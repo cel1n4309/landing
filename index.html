@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geburtstags-Reisegutschein: Ein Wochenende in Berlin mit Besuch der IFA 2027 (03.–05. September 2027). Alle Details zu Anreise, Unterkünften und Programm.">
+  <title>Happy Birthday! Berlin &amp; IFA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top-row">
+        <span class="badge badge-birthday">🎁 Happy Birthday · Dein Reise-Gutschein</span>
+        <button type="button" class="btn btn-confetti" id="confetti-btn">🎉 Konfetti!</button>
+      </div>
+
+      <div class="ticket-card">
+        <div class="ticket-main">
+          <h1 class="hero-title">Berlin &amp; <span>IFA 2027</span></h1>
+          <p class="hero-subtitle">
+            Alles Gute zum Geburtstag! Pack die Neugier ein: Wir fahren gemeinsam nach Berlin,
+            tauchen auf der IFA in die Technik von morgen ein und genießen ein großartiges Wochenende in der Hauptstadt.
+          </p>
+
+          <div class="ticket-facts">
+            <div class="fact-item">
+              <span class="fact-label">Reisezeitraum</span>
+              <span class="fact-value">03. – 05. September 2027</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Dauer</span>
+              <span class="fact-value">3 Tage / 2 Nächte</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">Highlight</span>
+              <span class="fact-value">IFA Berlin · Messe Berlin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ticket-divider" aria-hidden="true">
+          <div class="ticket-perforation"></div>
+        </div>
+
+        <div class="ticket-countdown">
+          <div class="countdown-label">
+            <strong>Countdown bis zur Abreise</strong>
+            Freitag, 03.09.2027 (früheste Bahn 04:56 Uhr)
+          </div>
+          <div class="countdown-grid" id="countdown-grid" aria-live="polite">
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-days">--</span>
+              <span class="countdown-unit">Tage</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-hours">--</span>
+              <span class="countdown-unit">Std</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-minutes">--</span>
+              <span class="countdown-unit">Min</span>
+            </div>
+            <div class="countdown-box">
+              <span class="countdown-num" id="cd-seconds">--</span>
+              <span class="countdown-unit">Sek</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky-nav" aria-label="Schnellnavigation">
+    <div class="container">
+      <div class="nav-scroll">
+        <a class="nav-pill is-active" href="#anreise">🚆 An- &amp; Abreise</a>
+        <a class="nav-pill" href="#ifa">⚡ IFA 2027</a>
+        <a class="nav-pill" href="#unterkuenfte">🏨 Unterkünfte</a>
+        <a class="nav-pill" href="#programm">🗓️ Wochenend-Plan</a>
+        <a class="nav-pill" href="#tipps">🎒 Tipps &amp; Checkliste</a>
+        <a class="nav-pill" href="#wunsch">💌 Deine Wahl</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Section 1: Anreise & Abreise -->
+    <section class="section" id="anreise">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Mobilität &amp; Verbindungen</span>
+          <h2 class="section-title">Anreise &amp; Abreise</h2>
+          <p class="section-desc">
+            Du entscheidest, wie wir am liebsten reisen – ob entspannt früh mit dem Zug oder über Nacht mit dem Flixbus.
+            Wähle unten einfach deine Favoriten aus.
+          </p>
+        </div>
+
+        <h3 class="sub-heading">➡️ Anreise · Freitag, 03.09.2027</h3>
+        <div class="grid-2">
+          <article class="card pick-card" data-pick-group="anreise" data-pick-value="Bahn (Fr, 03.09.2027 · 04:56–12:23 Uhr)">
+            <div class="card-top">
+              <div>
+                <h4 class="card-title">🚆 Bahn</h4>
+                <div class="time-range">04:56 – 12:23 Uhr</div>
+              </div>
+              <span class="badge badge-cobalt">Freitag, 03.09.2027</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-chip">⏱️ Dauer: 7 Std. 27 Min.</span>
+              <span class="meta-chip">📍 Ziel: Berlin Hbf</span>
+            </div>
+            <div class="card-note is-highlight">
+              <strong>Perfektes Timing:</strong> Kommt um 12:23 Uhr in Berlin an – genau passend zur IFA-Publikumsöffnung ab 12:00 Uhr!
+            </div>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+            </div>
+          </article>
+
+          <article class="card pick-card" data-pick-group="anreise" data-pick-value="Flixbus (Nachtfahrt 23:30–08:40 Uhr am Fr, 03.09.2027)">
+            <div class="card-top">
+              <div>
+                <h4 class="card-title">🚌 Flixbus</h4>
+                <div class="time-range">23:30 – 8:40 Uhr</div>
+              </div>
+              <span class="badge badge-gold">Ankunft Fr, 03.09.2027</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-chip">⏱️ Dauer: 9 Std. 10 Min.</span>
+              <span class="meta-chip">📍 Ziel: Berlin ZOB</span>
+            </div>
+            <div class="card-note is-warning">
+              <strong>Wichtiger Hinweis zur Nachtfahrt:</strong> Abfahrt bereits am Donnerstagabend (02.09.) um 23:30 Uhr → Ankunft am Freitagmorgen (03.09.) um 08:40 Uhr am ZOB Berlin – direkt neben dem Messegelände!
+            </div>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-heading">⬅️ Abreise · Sonntag, 05.09.2027</h3>
+        <div class="grid-2">
+          <article class="card pick-card" data-pick-group="abreise" data-pick-value="Bahn (So, 05.09.2027 · 13:56–21:48 Uhr)">
+            <div class="card-top">
+              <div>
+                <h4 class="card-title">🚆 Bahn</h4>
+                <div class="time-range">13:56 – 21:48 Uhr</div>
+              </div>
+              <span class="badge badge-cobalt">Sonntag, 05.09.2027</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-chip">⏱️ Dauer: 7 Std. 52 Min.</span>
+              <span class="meta-chip">📍 Start: Berlin Hbf</span>
+            </div>
+            <p class="card-text">
+              Genug Zeit für ein entspanntes Sonntagsfrühstück und einen letzten Spaziergang im Zentrum, bevor wir abends wieder zu Hause ankommen.
+            </p>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+            </div>
+          </article>
+
+          <article class="card pick-card" data-pick-group="abreise" data-pick-value="Flixbus (So, 05.09.2027 · 13:15–22:05 Uhr)">
+            <div class="card-top">
+              <div>
+                <h4 class="card-title">🚌 Flixbus</h4>
+                <div class="time-range">13:15 – 22:05 Uhr</div>
+              </div>
+              <span class="badge badge-gold">Sonntag, 05.09.2027</span>
+            </div>
+            <div class="meta-row">
+              <span class="meta-chip">⏱️ Dauer: 8 Std. 50 Min.</span>
+              <span class="meta-chip">📍 Start: Berlin ZOB</span>
+            </div>
+            <p class="card-text">
+              Direkte Abfahrt vom Zentralen Omnibusbahnhof (ZOB) am Kaiserdamm – ideal, falls wir im Berliner Westen übernachten.
+            </p>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: IFA 2027 Eckdaten -->
+    <section class="section" id="ifa">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technik, Trends &amp; Live-Erlebnisse</span>
+          <h2 class="section-title">IFA 2027 – Alle Eckdaten</h2>
+          <p class="section-desc">
+            Die weltweit führende Messe für Consumer Electronics und Home Appliances findet direkt an unserem Geburtstagswochenende in Berlin statt.
+          </p>
+        </div>
+
+        <div class="ifa-banner">
+          <div class="ifa-banner-grid">
+            <div>
+              <span class="badge badge-birthday" style="margin-bottom: 12px;">03. – 07. September 2027</span>
+              <h3>Messe Berlin (Berlin ExpoCenter City)</h3>
+              <p>
+                <strong>Adresse:</strong> Messedamm 22, 14055 Berlin<br>
+                Wir besuchen die IFA direkt am Eröffnungswochenende (Freitag bis Sonntag).
+                Tickets und Hallenpläne erscheinen vorab im offiziellen Ticketshop.
+              </p>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                <a class="btn btn-coral" href="https://www.ifa-berlin.com" target="_blank" rel="noopener noreferrer">🌐 Offizielle Website: ifa-berlin.com</a>
+                <a class="btn btn-secondary" href="https://maps.google.com/?q=Messe+Berlin+Messedamm+22+14055+Berlin" target="_blank" rel="noopener noreferrer">📍 In Google Maps öffnen</a>
+              </div>
+            </div>
+
+            <div class="ifa-hours-box">
+              <strong>🕒 Öffnungszeiten (Privatbesucher)</strong>
+              <ul>
+                <li>
+                  <span>Fr, 03.09.2027</span>
+                  <strong>12:00 – 18:00 Uhr</strong>
+                </li>
+                <li>
+                  <span>Sa, 04.09.2027</span>
+                  <strong>10:00 – 18:00 Uhr</strong>
+                </li>
+                <li>
+                  <span>So, 05.09.2027</span>
+                  <strong>10:00 – 18:00 Uhr</strong>
+                </li>
+              </ul>
+              <p style="margin: 10px 0 0; font-size: 0.78rem; color: rgba(255,255,255,0.72);">
+                Hinweis: Freitagvormittag bis 12:00 Uhr ist für Fachbesucher &amp; Presse reserviert.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3 class="card-title">✨ Themenwelten &amp; Highlights</h3>
+            <p class="card-text">
+              Von KI-Gadgets über Smart-Home-Neuheiten bis zu Open-Air-Konzerten bietet das Messegelände jede Menge Entdeckungen:
+            </p>
+            <div class="tag-cloud">
+              <span class="topic-tag">🤖 AI &amp; Computing</span>
+              <span class="topic-tag">🏡 Smart Home</span>
+              <span class="topic-tag">🎧 Audio &amp; HiFi</span>
+              <span class="topic-tag">📺 Home &amp; Entertainment</span>
+              <span class="topic-tag">🎮 Gaming &amp; Mobility</span>
+              <span class="topic-tag">🚀 IFA Next (Startups)</span>
+              <span class="topic-tag">🎶 IFA Sommergarten</span>
+            </div>
+            <p class="card-text">
+              Tipp: Der <strong>IFA Sommergarten</strong> in der Mitte des Geländes eignet sich perfekt für eine Pause an der frischen Luft, Streetfood und Live-Acts.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card-title">🚇 ÖPNV zur Messe Berlin</h3>
+            <ul class="transit-list">
+              <li>
+                <span class="line-pill line-s">S41 / S42 / S46</span>
+                <div><strong>Messe Nord / ICC (ZOB)</strong> – direkt am Nordeingang &amp; direkt beim Flixbus-ZOB.</div>
+              </li>
+              <li>
+                <span class="line-pill line-s">S3 / S9</span>
+                <div><strong>Messe Süd (Eichkamp)</strong> – direkter Zugang zum Südeingang der Messe.</div>
+              </li>
+              <li>
+                <span class="line-pill line-s">S-Bahn</span>
+                <div><strong>Westkreuz</strong> – wichtiger Umsteigeknoten, ca. 5–10 Min. Fußweg zum Gelände.</div>
+              </li>
+              <li>
+                <span class="line-pill line-u">U2</span>
+                <div><strong>Kaiserdamm</strong> oder <strong>Theodor-Heuss-Platz</strong> – ca. 8–10 Min. Fußweg zum Nordeingang.</div>
+              </li>
+            </ul>
+            <div class="card-note is-warning">
+              <strong>Wichtig für Tickets:</strong> IFA-Eintrittskarten gelten in der Regel <em>nicht</em> als BVG-Fahrschein. Am besten das Deutschlandticket nutzen oder ein BVG 24h-/48h-Ticket (Tarifzone AB) einplanen.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Unterkünfte -->
+    <section class="section" id="unterkuenfte">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">4 Möglichkeiten für 2 Nächte (03.–05.09.)</span>
+          <h2 class="section-title">Unterkünfte in Berlin</h2>
+          <p class="section-desc">
+            Von besonders nah an der Messe bis hin zum gemütlichen Kreuzberg-Kiez oder der Übernachtung bei Freunden – wähle einfach deinen Favoriten!
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Option 1: Enjoy Hostel -->
+          <article class="card pick-card" data-pick-group="unterkunft" data-pick-value="Enjoy Hostel Berlin City West (Wilmersdorf)">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Enjoy Hostel Berlin City West</h3>
+                <div class="meta-row">📍 Kalischer Str. 38, 10713 Berlin (Wilmersdorf)</div>
+              </div>
+              <span class="badge badge-cobalt">Kürzester Weg zur IFA</span>
+            </div>
+            <p class="card-text">
+              Ruhige Lage im Berliner Westen – nur ca. 5–10 Min. zu Fuß bis <strong>S/U Heidelberger Platz</strong>.
+              Von dort fährt die Ringbahn (S41/S42) in rund 10 Minuten direkt bis <strong>Messe Nord / ICC</strong>.
+            </p>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+              <a class="map-link" href="https://maps.google.com/?q=Enjoy+Hostel+Berlin+City+West+Kalischer+Str+38+10713+Berlin" target="_blank" rel="noopener noreferrer">🗺️ Karte öffnen ↗</a>
+            </div>
+          </article>
+
+          <!-- Option 2: Coffee Inn Hostel -->
+          <article class="card pick-card" data-pick-group="unterkunft" data-pick-value="Coffee Inn Hostel Berlin (Schöneberg)">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Coffee Inn Hostel Berlin</h3>
+                <div class="meta-row">📍 Pallasstraße 35, 10781 Berlin (Schöneberg)</div>
+              </div>
+              <span class="badge badge-success">Zentral &amp; angebunden</span>
+            </div>
+            <p class="card-text">
+              Zentral in Schöneberg gelegen, ca. 5–10 Min. bis <strong>S/U Yorckstraße</strong> (S1, S2, U7) und nahe
+              <strong>U Bülowstraße</strong> (U2 fährt ohne Umstieg direkt bis Kaiserdamm/Messe).
+            </p>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+              <a class="map-link" href="https://maps.google.com/?q=Coffee+Inn+Hostel+Berlin+Pallasstrasse+35+10781+Berlin" target="_blank" rel="noopener noreferrer">🗺️ Karte öffnen ↗</a>
+            </div>
+          </article>
+
+          <!-- Option 3: Hotel Prens -->
+          <article class="card pick-card" data-pick-group="unterkunft" data-pick-value="Hotel Prens Berlin (Kreuzberg)">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Hotel Prens Berlin</h3>
+                <div class="meta-row">📍 Kottbusser Damm 102, 10967 Berlin (Kreuzberg)</div>
+              </div>
+              <span class="badge badge-birthday">Hotel-Komfort &amp; Kiez</span>
+            </div>
+            <p class="card-text">
+              Komfortables Hotel direkt am schönen Maybachufer / Landwehrkanal. Die U-Bahn-Station
+              <strong>Schönleinstraße (U8)</strong> liegt nur 100–200 m entfernt – ideal für Cafés, Spaziergänge &amp; Abendessen im Kiez.
+            </p>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+              <a class="map-link" href="https://maps.google.com/?q=Hotel+Prens+Berlin+Kottbusser+Damm+102+10967+Berlin" target="_blank" rel="noopener noreferrer">🗺️ Karte öffnen ↗</a>
+            </div>
+          </article>
+
+          <!-- Option 4: Felix & Johanna -->
+          <article class="card pick-card" data-pick-group="unterkunft" data-pick-value="Bei Freunden: Felix &amp; Johanna">
+            <div class="card-top">
+              <div>
+                <h3 class="card-title">Bei Freunden: Felix &amp; Johanna</h3>
+                <div class="meta-row">📍 Berlin · Private Übernachtung</div>
+              </div>
+              <span class="badge badge-gold">Anfrage offen</span>
+            </div>
+            <p class="card-text">
+              Die persönlichste Option: gemütlich übernachten, gemeinsame Abende verbringen und echte
+              Berliner Insidertipps aus erster Hand bekommen. Wir müssen nur rechtzeitig bei Felix &amp; Johanna anfragen.
+            </p>
+            <div class="card-note is-warning">
+              <strong>Nächster Schritt:</strong> Kurz abklären, ob vom 03.–05.09.2027 Platz frei ist.
+            </div>
+            <div class="card-actions">
+              <button type="button" class="pick-btn" data-pick-btn>Als Favorit wählen</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Vorgeschlagener Wochenend-Plan -->
+    <section class="section" id="programm">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Inspirations-Ablauf</span>
+          <h2 class="section-title">Vorgeschlagener Wochenend-Plan</h2>
+          <p class="section-desc">
+            So könnte unser perfektes Berlin- &amp; IFA-Wochenende aussehen – natürlich komplett flexibel nach Lust und Laune.
+          </p>
+        </div>
+
+        <div class="day-tabs" role="tablist" aria-label="Tagesprogramm">
+          <button type="button" class="day-tab is-active" role="tab" aria-selected="true" data-day-tab="friday">Freitag, 03.09.</button>
+          <button type="button" class="day-tab" role="tab" aria-selected="false" data-day-tab="saturday">Samstag, 04.09.</button>
+          <button type="button" class="day-tab" role="tab" aria-selected="false" data-day-tab="sunday">Sonntag, 05.09.</button>
+        </div>
+
+        <!-- Freitag -->
+        <div class="day-panel is-active" id="day-friday" role="tabpanel">
+          <ul class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-time" id="friday-arrival-time">08:40 / 12:23</div>
+              <div class="timeline-content">
+                <h4 id="friday-arrival-title">Ankunft in Berlin</h4>
+                <p id="friday-arrival-desc">
+                  Mit der Bahn (12:23 Uhr am Hauptbahnhof) oder bereits früh morgens mit dem Flixbus (08:40 Uhr am ZOB).
+                  Tipp: Wähle oben deine bevorzugte Anreise aus, dann passt sich dieser Programmpunkt automatisch an!
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">ab 12:00</div>
+              <div class="timeline-content">
+                <h4>Erster Eindruck auf der IFA oder entspannter Kiez-Start</h4>
+                <p>
+                  Ab 12:00 Uhr öffnet die IFA für Privatbesucher. Wir können direkt für den ersten Überblick über das Gelände schlendern
+                  oder erstmal in Ruhe einchecken und durch Charlottenburg/Schöneberg spazieren.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">Abends</div>
+              <div class="timeline-content">
+                <h4>Ankommen &amp; Geburtstags-Abendessen</h4>
+                <p>
+                  Gemütliches Dinner in Berlin – zum Beispiel rund um die Kantstraße in Charlottenburg (nur wenige Stationen von der Messe)
+                  oder am Landwehrkanal in Kreuzberg.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Samstag -->
+        <div class="day-panel" id="day-saturday" role="tabpanel">
+          <ul class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-time">09:00</div>
+              <div class="timeline-content">
+                <h4>Stärkendes Frühstück &amp; Start Richtung Messe</h4>
+                <p>Guter Kaffee, entspanntes Frühstück und dann mit S-Bahn oder U2 direkt zur Messe Berlin.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">10:00 – 18:00</div>
+              <div class="timeline-content">
+                <h4>Großer IFA-Haupttag</h4>
+                <p>
+                  Alle Wunsch-Hallen entdecken: AI &amp; Computing, Smart Home, Audio-Demos, IFA Next und zwischendurch eine Pause
+                  mit Musik &amp; Snacks im IFA Sommergarten.
+                </p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">Abends</div>
+              <div class="timeline-content">
+                <h4>Berlin bei Nacht genießen</h4>
+                <p>
+                  Abendessen nach Wahl, Drinks oder ein Spaziergang an Spree, Reichstag und Brandenburger Tor – einfach das Wochenende feiern.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Sonntag -->
+        <div class="day-panel" id="day-sunday" role="tabpanel">
+          <ul class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-time">09:30</div>
+              <div class="timeline-content">
+                <h4>Ausgiebiger Sonntags-Brunch</h4>
+                <p>Ausschlafen, Koffer packen und in einem Berliner Lieblingscafé entspannt brunchen.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">11:00</div>
+              <div class="timeline-content">
+                <h4>Kleiner Berlin-Abschiedsspaziergang</h4>
+                <p>Noch ein letzter Abstecher durch den Tiergarten, am Landwehrkanal oder am Schloss Charlottenburg.</p>
+              </div>
+            </li>
+            <li class="timeline-item">
+              <div class="timeline-time">13:15 / 13:56</div>
+              <div class="timeline-content">
+                <h4>Heimreise ab Berlin</h4>
+                <p>Mit dem Flixbus ab ZOB (13:15 – 22:05 Uhr) oder mit der Bahn ab Hauptbahnhof (13:56 – 21:48 Uhr) zurück nach Hause.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Tipps & Checkliste -->
+    <section class="section" id="tipps">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Gut vorbereitet</span>
+          <h2 class="section-title">Praxistipps &amp; Checkliste</h2>
+          <p class="section-desc">
+            Kleine Helfer für einen stressfreien Städtetrip und viele Kilometer auf dem Messegelände.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 24px;">
+          <article class="card">
+            <h3 class="card-title">👟 Schuhe &amp; Powerbank</h3>
+            <p class="card-text">
+              Auf der IFA kommen schnell 15.000+ Schritte pro Tag zusammen – bequeme Sneaker und eine volle Powerbank fürs Handy sind Gold wert.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">🎟️ Früh buchen lohnt sich</h3>
+            <p class="card-text">
+              DB-Sparpreise und Unterkünfte rund um das IFA-Wochenende sind früh deutlich günstiger. Tickets für die IFA gibt es vorab online.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card-title">🚇 BVG Tarifzone AB</h3>
+            <p class="card-text">
+              Sowohl die Innenstadt als auch die Messe Berlin liegen komplett in der Berliner Tarifzone AB (oder bequem mit dem Deutschlandticket).
+            </p>
+          </article>
+        </div>
+
+        <div class="card">
+          <div class="progress-wrap">
+            <div class="progress-header">
+              <span>Reise-Checkliste (wird automatisch auf diesem Gerät gespeichert)</span>
+              <span id="checklist-progress-text">0 von 5 erledigt</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="checklist-progress-fill"></div>
+            </div>
+          </div>
+
+          <ul class="checklist" id="checklist">
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="check-friends">
+                <span>Felix &amp; Johanna wegen Übernachtung anfragen oder Wunsch-Unterkunft auswählen</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="check-transport">
+                <span>An- und Abreise (Bahn oder Flixbus) festlegen &amp; Tickets buchen</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="check-ifa">
+                <span>IFA 2027 Tickets sichern, sobald der offizielle Vorverkauf auf ifa-berlin.com startet</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="check-bvg">
+                <span>Deutschlandticket checken oder BVG-AB-Ticket für das Wochenende einplanen</span>
+              </label>
+            </li>
+            <li>
+              <label class="check-item">
+                <input type="checkbox" data-check-id="check-pack">
+                <span>Bequeme Schuhe, Powerbank &amp; leichte Trinkflasche für die Messe einpacken</span>
+              </label>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Wunsch-Zusammenfassung -->
+    <section class="section" id="wunsch">
+      <div class="container">
+        <div class="summary-box">
+          <span class="badge badge-gold" style="margin-bottom: 10px;">💌 Sag mir, wie wir reisen!</span>
+          <h2 class="section-title">Deine aktuelle Wunsch-Kombination</h2>
+          <p class="section-desc">
+            Tippe oben bei Anreise, Unterkunft und Abreise auf deine Favoriten und schick mir deine Auswahl direkt per WhatsApp oder Zwischenablage.
+          </p>
+
+          <div class="summary-grid">
+            <div class="summary-slot">
+              <div class="summary-slot-label">Anreise (Fr, 03.09.)</div>
+              <div class="summary-slot-value" id="summary-anreise">Noch nicht gewählt</div>
+            </div>
+            <div class="summary-slot">
+              <div class="summary-slot-label">Unterkunft (2 Nächte)</div>
+              <div class="summary-slot-value" id="summary-unterkunft">Noch nicht gewählt</div>
+            </div>
+            <div class="summary-slot">
+              <div class="summary-slot-label">Abreise (So, 05.09.)</div>
+              <div class="summary-slot-value" id="summary-abreise">Noch nicht gewählt</div>
+            </div>
+          </div>
+
+          <div class="summary-actions">
+            <button type="button" class="btn btn-primary" id="copy-wish-btn">📋 Wunsch kopieren</button>
+            <a class="btn btn-whatsapp" id="whatsapp-wish-btn" href="https://wa.me/" target="_blank" rel="noopener noreferrer">💬 Per WhatsApp schicken</a>
+            <button type="button" class="btn btn-secondary" id="reset-wish-btn">↺ Auswahl zurücksetzen</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>Mit Vorfreude erstellt für unseren Geburtstagstrip nach Berlin · 03.–05. September 2027</div>
+      <div class="footer-links">
+        <a href="karte.html">🪪 Geburtstagskarte mit QR-Code erstellen &amp; drucken</a>
+        <a href="https://www.ifa-berlin.com" target="_blank" rel="noopener noreferrer">🌐 Offizielle IFA-Seite</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

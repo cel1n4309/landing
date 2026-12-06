@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geburtstagskarte &amp; QR-Code · Berlin &amp; IFA 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero no-print" style="padding: 24px 0;">
+    <div class="container">
+      <div class="hero-top-row" style="margin-bottom: 10px;">
+        <span class="badge badge-birthday">🪪 Karten- &amp; QR-Studio</span>
+        <a class="btn btn-secondary" href="index.html">← Zurück zur Reise-Website</a>
+      </div>
+      <h1 class="hero-title" style="font-size: clamp(1.6rem, 4vw, 2.3rem); margin-bottom: 6px;">
+        Geburtstagskarte mit <span>QR-Code</span>
+      </h1>
+      <p class="hero-subtitle" style="margin-bottom: 0;">
+        Personalisiere deine Karte, füge deine Online-URL ein und drucke sie direkt aus oder lade den QR-Code als PNG herunter.
+      </p>
+    </div>
+  </header>
+
+  <main class="studio-page">
+    <div class="container">
+      <div class="studio-layout">
+        <!-- Configuration Panel (hidden on print) -->
+        <aside class="studio-panel no-print" aria-label="Karten-Einstellungen">
+          <h2 style="margin: 0 0 14px; font-family: var(--font-display); font-size: 1.3rem;">Karte anpassen</h2>
+
+          <div id="hosting-status-banner" class="alert-banner alert-warning">
+            Hinweis wird geladen …
+          </div>
+
+          <div class="form-group">
+            <label for="input-url">Website-URL für den QR-Code</label>
+            <input type="url" id="input-url" class="form-control" placeholder="https://deine-seite.netlify.app/">
+            <p class="form-hint">
+              Wichtig: Für den Scan mit dem Handy muss hier eine öffentlich erreichbare <code>https://</code>-URL stehen (keine lokale <code>file://</code>-Adresse).
+            </p>
+          </div>
+
+          <div class="form-group">
+            <label for="input-recipient">Anrede / Empfänger</label>
+            <input type="text" id="input-recipient" class="form-control" value="Alles Gute zum Geburtstag!">
+          </div>
+
+          <div class="form-group">
+            <label for="input-message">Persönlicher Text auf der Karte</label>
+            <textarea id="input-message" class="form-control">Ich schenke dir ein gemeinsames Wochenende in Berlin – inklusive Besuch auf der IFA 2027!
+
+Scanne einfach den QR-Code: Auf unserer Reise-Seite findest du alle Zug- &amp; Buszeiten, Unterkunftsideen und die Infos zur Messe. Such dir deine Favoriten aus!</textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="input-sender">Unterschrift / Absender</label>
+            <input type="text" id="input-sender" class="form-control" value="Dein Reisebegleiter 🎉">
+          </div>
+
+          <div class="form-group">
+            <label for="input-format">Kartenformat für den Druck</label>
+            <select id="input-format" class="form-control">
+              <option value="postcard">Postkarte (A6-Format · einseitig)</option>
+              <option value="foldable">Klappkarte (A5 hoch → auf A6 falten)</option>
+            </select>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 20px;">
+            <button type="button" class="btn btn-coral" id="print-card-btn">🖨️ Karte drucken / als PDF speichern</button>
+            <button type="button" class="btn btn-primary" id="download-qr-btn">⬇️ QR-Code als PNG herunterladen (1000×1000 px)</button>
+          </div>
+
+          <p class="form-hint" id="qr-engine-status" style="margin-top: 12px;"></p>
+        </aside>
+
+        <!-- Printable Card Preview -->
+        <section class="preview-stage" aria-label="Druckvorschau der Geburtstagskarte">
+          <div class="gift-card-sheet" id="gift-card-sheet">
+            <div class="fold-guide">✂️ Hier oben Rückseite / Innenseite lassen · Gestrichelte Linie = Falzlinie (auf A6 falten)</div>
+
+            <div class="gift-card-header">
+              <span class="gift-card-kicker">Geburtstags-Reisegutschein</span>
+              <h2 class="gift-card-title">Berlin &amp; IFA 2027</h2>
+              <p class="gift-card-date">03. – 05. September 2027 · Messe Berlin &amp; Hauptstadt-Wochenende</p>
+
+              <!-- Minimalist Berlin Skyline SVG -->
+              <svg class="skyline-art" viewBox="0 0 600 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M0 56H115V38H126V26H142V56H165V42H184V29H198V56H246V35H258V56H282V24L286 18V8L288 3L290 8V18L294 24V56H320V40H334V32H348V56H372V36H394V44H416V27H434V56H460V38H482V56H510V33H526V25H540V56H600" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="288" cy="21" r="6" fill="#E25643"/>
+              </svg>
+            </div>
+
+            <div class="gift-card-body">
+              <div>
+                <h3 class="gift-recipient" id="preview-recipient">Alles Gute zum Geburtstag!</h3>
+                <p class="gift-message" id="preview-message"></p>
+                <p class="gift-sender" id="preview-sender">Dein Reisebegleiter 🎉</p>
+              </div>
+
+              <div class="qr-frame">
+                <div class="qr-code-box" id="qr-code-box" aria-label="QR-Code zur Reise-Website"></div>
+                <p class="qr-caption">Scanne mich für alle Reisedetails</p>
+                <p class="qr-url-preview" id="preview-url"></p>
+              </div>
+            </div>
+
+            <div class="gift-card-footer">
+              <span>🚆 Bahn &amp; Flixbus Optionen</span>
+              <span>⚡ IFA Berlin (Messedamm 22)</span>
+              <span>🏨 4 Unterkunfts-Ideen</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <div class="toast no-print" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Primary QR Code library + fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script>
+    if (typeof window.qrcode !== 'function') {
+      document.write('<script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"><\/script>');
+    }
+  </script>
+  <script src="js/karte.js"></script>
+</body>
+</html>
